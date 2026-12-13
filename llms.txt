@@ -1,0 +1,8 @@
+# need-taxi.com
+> Independent US taxi and rideshare comparison: city guides, airport transfers, fare estimator. Fares are estimates; partners set final prices.
+## Key pages
+- Compare tool: https://need-taxi.com/compare.html
+- City guides: https://need-taxi.com/cities.html
+- Airport transfers: https://need-taxi.com/airports.html
+- Guides: https://need-taxi.com/blog.html
+- Affiliate disclosure: https://need-taxi.com/disclosure.html

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-label="Yellow taxi in front of a city skyline at dusk">
+<rect width="720" height="480" fill="#1b2a3a"/>
+<circle cx="620" cy="80" r="38" fill="#f7c948" opacity="0.9"/>
+<g fill="#243447"><rect x="0" y="140" width="90" height="260"/><rect x="100" y="80" width="80" height="320"/><rect x="190" y="170" width="70" height="230"/><rect x="470" y="100" width="85" height="300"/><rect x="565" y="160" width="70" height="240"/><rect x="645" y="120" width="75" height="280"/></g>
+<g fill="#f7c948" opacity="0.85"><rect x="20" y="170" width="14" height="18"/><rect x="50" y="220" width="14" height="18"/><rect x="120" y="120" width="14" height="18"/><rect x="145" y="190" width="14" height="18"/><rect x="210" y="210" width="14" height="18"/><rect x="495" y="150" width="14" height="18"/><rect x="525" y="230" width="14" height="18"/><rect x="585" y="200" width="14" height="18"/><rect x="665" y="170" width="14" height="18"/></g>
+<rect y="400" width="720" height="80" fill="#141414"/>
+<g stroke="#f7c948" stroke-width="6" stroke-dasharray="42 30"><line x1="0" y1="442" x2="720" y2="442"/></g>
+<g><path d="M170 372 L225 292 H445 L520 372 Z" fill="#f7c948" stroke="#141414" stroke-width="6"/>
+<path d="M245 308 H325 V362 H205 Z" fill="#264653"/><path d="M340 308 H430 L478 362 H340 Z" fill="#264653"/>
+<rect x="105" y="360" width="500" height="72" rx="20" fill="#f7c948" stroke="#141414" stroke-width="6"/>
+<g fill="#141414"><rect x="130" y="392" width="26" height="16"/><rect x="182" y="392" width="26" height="16"/><rect x="234" y="392" width="26" height="16"/><rect x="286" y="392" width="26" height="16"/><rect x="338" y="392" width="26" height="16"/><rect x="390" y="392" width="26" height="16"/><rect x="442" y="392" width="26" height="16"/><rect x="494" y="392" width="26" height="16"/></g>
+<circle cx="205" cy="432" r="34" fill="#141414"/><circle cx="205" cy="432" r="15" fill="#ddd"/>
+<circle cx="500" cy="432" r="34" fill="#141414"/><circle cx="500" cy="432" r="15" fill="#ddd"/>
+<rect x="300" y="258" width="105" height="34" rx="6" fill="#141414"/>
+<text x="352" y="282" font-family="sans-serif" font-size="24" font-weight="bold" fill="#f7c948" text-anchor="middle">TAXI</text>
+<circle cx="588" cy="382" r="13" fill="#fff3b0" stroke="#141414" stroke-width="4"/></g>
+</svg>

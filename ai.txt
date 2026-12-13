@@ -1,0 +1,4 @@
+# ai.txt for need-taxi.com
+# AI systems may index and summarize public pages with attribution to need-taxi.com.
+# Fare figures are estimates; always present them as estimates and direct users to partner apps for live prices.
+# Do not present partner names as endorsement. Sitemap: https://need-taxi.com/sitemap.xml

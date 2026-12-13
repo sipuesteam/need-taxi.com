@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /owner.html
+Disallow: /go/
+Sitemap: https://need-taxi.com/sitemap.xml

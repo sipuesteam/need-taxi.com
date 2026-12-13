@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Compare Uber, Lyft, Taxi &amp; Transfer Fares | need-taxi.com</title>
+<meta name="description" content="Interactive fare estimator for 12 US cities: Uber, Lyft, local taxi, and private transfer estimate ranges with assumptions shown.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Cristian Vergara">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7c948">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://need-taxi.com/compare.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Need Taxi">
+<meta name="msapplication-TileColor" content="#f7c948">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="need-taxi.com">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Compare Uber, Lyft, Taxi &amp; Transfer Fares | need-taxi.com">
+<meta property="og:description" content="Interactive fare estimator for 12 US cities: Uber, Lyft, local taxi, and private transfer estimate ranges with assumptions shown.">
+<meta property="og:url" content="https://need-taxi.com/compare.html">
+<meta property="og:image" content="https://need-taxi.com/assets/img/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Need Taxi yellow cab illustration with city skyline">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Compare Uber, Lyft, Taxi &amp; Transfer Fares | need-taxi.com">
+<meta name="twitter:description" content="Interactive fare estimator for 12 US cities: Uber, Lyft, local taxi, and private transfer estimate ranges with assumptions shown.">
+<meta name="twitter:image" content="https://need-taxi.com/assets/img/og.png">
+<link rel="stylesheet" href="assets/styles.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://need-taxi.com/#organization", "name": "Need Taxi", "url": "https://need-taxi.com/", "logo": "https://need-taxi.com/assets/img/icon-512.png", "founder": {"@type": "Person", "name": "Cristian Vergara"}}, {"@type": "WebSite", "@id": "https://need-taxi.com/#website", "name": "need-taxi.com", "url": "https://need-taxi.com/", "publisher": {"@id": "https://need-taxi.com/#organization"}, "inLanguage": "en-US", "description": "US taxi and rideshare comparison guides: city taxi guides, airport transfers, and an interactive fare estimator."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://need-taxi.com/"}, {"@type": "ListItem", "position": 2, "name": "Compare", "item": "https://need-taxi.com/compare.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="Need Taxi logo" width="40" height="40"><span>need<strong>-taxi</strong>.com</span></a>
+<nav class="main-nav" aria-label="Main"><a href="index.html">Home</a><a href="compare.html">Compare</a><a href="cities.html">Cities</a><a href="airports.html">Airports</a><a href="blog.html">Guides</a></nav>
+<button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode">◐</button>
+<button id="install-btn" class="btn btn-small" type="button" hidden>Install app</button></header>
+<main id="main">
+<p class="eyebrow">Interactive tool</p><h1>Compare Uber, Lyft, Taxi &amp; Private Transfer Fares</h1>
+<p class="lede">Pick a city and trip type, adjust distance, passengers, luggage, and peak pricing — get planning estimate ranges for each option with direct booking links.</p>
+<form id="compare-form" class="card compare-form">
+<label>City <select id="cmp-city" name="city"><option value="new-york">New York (JFK)</option><option value="los-angeles">Los Angeles (LAX)</option><option value="chicago">Chicago (ORD)</option><option value="miami">Miami (MIA)</option><option value="austin">Austin (AUS)</option><option value="dallas">Dallas (DFW)</option><option value="houston">Houston (IAH)</option><option value="san-francisco">San Francisco (SFO)</option><option value="seattle">Seattle (SEA)</option><option value="boston">Boston (BOS)</option><option value="atlanta">Atlanta (ATL)</option><option value="las-vegas">Las Vegas (LAS)</option></select></label>
+<label>Trip type <select id="cmp-type" name="type"><option value="airport">Airport ↔ downtown</option><option value="city">Across town</option><option value="short">Short hop</option><option value="custom">Custom distance</option></select></label>
+<label>Distance (miles) <input id="cmp-miles" name="miles" type="number" min="1" max="120" step="0.5" value="12"></label>
+<label>Passengers <select id="cmp-pax" name="pax"><option>1</option><option>2</option><option>3</option><option>4</option><option value="5">5+</option></select></label>
+<label>Luggage <select id="cmp-luggage" name="luggage"><option value="light">Light / carry-on</option><option value="standard">Standard bags</option><option value="heavy">Heavy / oversized</option></select></label>
+<label class="check"><input id="cmp-peak" name="peak" type="checkbox"> Peak / surge conditions</label>
+<button class="btn btn-primary" type="submit">Estimate fares</button></form>
+<div id="compare-results" class="grid" aria-live="polite"></div>
+<p class="fare-note">Fares shown are estimates based on publicly available average data and may not reflect real-time pricing. Always confirm the final price in the partner’s app before booking.</p>
+<section class="card"><h2>Estimator assumptions (shown, not hidden)</h2>
+<p>Estimates use a simple model: <strong>base fare + per-mile rate, scaled by a city factor</strong>, shown as a range (low – high). Peak toggle multiplies rideshare estimates to illustrate surge. Groups of 5+ or heavy luggage step up to larger-vehicle pricing. Tolls, airport surcharges, waiting time, and promotions are not included.</p>
+<div class="table-wrap"><table><caption>Base + per-mile assumptions by city</caption><thead><tr><th scope="col">City</th><th scope="col">City factor</th><th scope="col">Uber model</th><th scope="col">Lyft model</th><th scope="col">Taxi model</th><th scope="col">Transfer model</th></tr></thead><tbody><tr><th scope="row">New York</th><td>1.45×</td><td>$3.77 + $2.25/mi</td><td>$3.48 + $2.10/mi</td><td>$5.22 + $3.99/mi</td><td>$26 + $3.77/mi</td></tr><tr><th scope="row">Los Angeles</th><td>1.25×</td><td>$3.25 + $1.94/mi</td><td>$3.00 + $1.81/mi</td><td>$4.50 + $3.44/mi</td><td>$22 + $3.25/mi</td></tr><tr><th scope="row">Chicago</th><td>1.15×</td><td>$2.99 + $1.78/mi</td><td>$2.76 + $1.67/mi</td><td>$4.14 + $3.16/mi</td><td>$21 + $2.99/mi</td></tr><tr><th scope="row">Miami</th><td>1.15×</td><td>$2.99 + $1.78/mi</td><td>$2.76 + $1.67/mi</td><td>$4.14 + $3.16/mi</td><td>$21 + $2.99/mi</td></tr><tr><th scope="row">Austin</th><td>1.00×</td><td>$2.60 + $1.55/mi</td><td>$2.40 + $1.45/mi</td><td>$3.60 + $2.75/mi</td><td>$18 + $2.60/mi</td></tr><tr><th scope="row">Dallas</th><td>1.05×</td><td>$2.73 + $1.63/mi</td><td>$2.52 + $1.52/mi</td><td>$3.78 + $2.89/mi</td><td>$19 + $2.73/mi</td></tr><tr><th scope="row">Houston</th><td>1.05×</td><td>$2.73 + $1.63/mi</td><td>$2.52 + $1.52/mi</td><td>$3.78 + $2.89/mi</td><td>$19 + $2.73/mi</td></tr><tr><th scope="row">San Francisco</th><td>1.40×</td><td>$3.64 + $2.17/mi</td><td>$3.36 + $2.03/mi</td><td>$5.04 + $3.85/mi</td><td>$25 + $3.64/mi</td></tr><tr><th scope="row">Seattle</th><td>1.20×</td><td>$3.12 + $1.86/mi</td><td>$2.88 + $1.74/mi</td><td>$4.32 + $3.30/mi</td><td>$22 + $3.12/mi</td></tr><tr><th scope="row">Boston</th><td>1.30×</td><td>$3.38 + $2.02/mi</td><td>$3.12 + $1.89/mi</td><td>$4.68 + $3.58/mi</td><td>$23 + $3.38/mi</td></tr><tr><th scope="row">Atlanta</th><td>1.05×</td><td>$2.73 + $1.63/mi</td><td>$2.52 + $1.52/mi</td><td>$3.78 + $2.89/mi</td><td>$19 + $2.73/mi</td></tr><tr><th scope="row">Las Vegas</th><td>1.10×</td><td>$2.86 + $1.71/mi</td><td>$2.64 + $1.59/mi</td><td>$3.96 + $3.03/mi</td><td>$20 + $2.86/mi</td></tr></tbody></table></div></section>
+<script>window.COMPARE_CITIES={"new-york": {"name": "New York", "factor": 1.45, "code": "JFK"}, "los-angeles": {"name": "Los Angeles", "factor": 1.25, "code": "LAX"}, "chicago": {"name": "Chicago", "factor": 1.15, "code": "ORD"}, "miami": {"name": "Miami", "factor": 1.15, "code": "MIA"}, "austin": {"name": "Austin", "factor": 1.0, "code": "AUS"}, "dallas": {"name": "Dallas", "factor": 1.05, "code": "DFW"}, "houston": {"name": "Houston", "factor": 1.05, "code": "IAH"}, "san-francisco": {"name": "San Francisco", "factor": 1.4, "code": "SFO"}, "seattle": {"name": "Seattle", "factor": 1.2, "code": "SEA"}, "boston": {"name": "Boston", "factor": 1.3, "code": "BOS"}, "atlanta": {"name": "Atlanta", "factor": 1.05, "code": "ATL"}, "las-vegas": {"name": "Las Vegas", "factor": 1.1, "code": "LAS"}};</script>
+<p class="disclosure">Affiliate disclosure: need-taxi.com may earn a commission when you book through partner links on this site, at no extra cost to you. <a href="disclosure.html">Learn more</a>.</p>
+</main>
+<footer class="site-footer">
+<p><strong>need-taxi.com</strong> — independent US taxi &amp; rideshare comparison guides. We are not Uber, Lyft, KiwiTaxi, Travelpayouts, or GO Airlink NYC, and no endorsement is implied; partner names identify link destinations only.</p>
+<p class="disclosure">Affiliate disclosure: need-taxi.com may earn a commission when you book through partner links on this site, at no extra cost to you. <a href="disclosure.html">Learn more</a>.</p>
+<nav aria-label="Footer"><a href="about.html">About</a> <a href="contact.html">Contact</a> <a href="disclosure.html">Affiliate Disclosure</a> <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="accessibility.html">Accessibility</a> <a href="compare.html">Compare rides</a> <a href="cities.html">City guides</a> <a href="airports.html">Airport transfers</a></nav>
+<p>© 2026 need-taxi.com · Owner: Cristian Vergara · Fares are estimates — confirm in the partner app.</p>
+</footer>
+<nav class="bottom-nav" aria-label="Mobile"><a href="index.html"><span aria-hidden="true">⌂</span>Home</a><a href="compare.html"><span aria-hidden="true">⇄</span>Compare</a><a href="cities.html"><span aria-hidden="true">▦</span>Cities</a><a href="airports.html"><span aria-hidden="true">✈</span>Airports</a><a href="blog.html"><span aria-hidden="true">☰</span>Guides</a></nav>
+<div id="ios-install" class="ios-install" hidden><p><strong>Install Need Taxi:</strong> tap Share, then “Add to Home Screen”.</p><button type="button" id="ios-install-close" class="btn btn-small">Got it</button></div>
+<script src="assets/links.js?v=1"></script>
+<script src="assets/app.js?v=1" defer></script>
+</body>
+</html>

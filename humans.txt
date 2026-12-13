@@ -1,0 +1,6 @@
+/* TEAM */
+Owner: Cristian Vergara
+Site: need-taxi.com (launched December 2026)
+/* SITE */
+Standards: HTML5, CSS, vanilla JS, PWA
+Artwork: original SVG/CSS, generated icons
