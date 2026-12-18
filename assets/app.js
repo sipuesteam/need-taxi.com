@@ -51,3 +51,6 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){
   html+='<p class="fare-note" style="grid-column:1/-1">Estimates for '+m+' miles in '+c.name+' using the assumptions table below. Fares are estimates based on publicly available average data. Actual prices vary by time, demand, and route. Confirm the final price in the partner\u2019s app before booking.</p>';
   document.getElementById('compare-results').innerHTML=html;}
  form.addEventListener('submit',run);run();})();
+
+/* VoiceFlow chat widget loader (2026-12-18) */
+(function(){if(window.__vfChatLoader)return;window.__vfChatLoader=true;var s=document.createElement("script");s.src="/assets/chat-widget.js?v=1";s.defer=true;(document.body||document.documentElement).appendChild(s);})();

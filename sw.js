@@ -3,11 +3,11 @@
  * come from network when online; cache is offline fallback only.
  * Bump CACHE_VERSION on every deploy that changes cached assets. */
 'use strict';
-var CACHE_VERSION='nt-v1-2026-12-13';
+var CACHE_VERSION='nt-v2-2026-12-18';
 var SHELL_CACHE=CACHE_VERSION+'-shell',IMAGE_CACHE=CACHE_VERSION+'-images';
 var OFFLINE_URL='offline.html';
 /* owner.html deliberately NOT precached. */
-var PRECACHE=['./','index.html','compare.html','cities.html','airports.html','blog.html','about.html','contact.html','disclosure.html','privacy.html','terms.html','accessibility.html','offline.html','assets/styles.css?v=1','assets/app.js?v=1','assets/links.js?v=1','manifest.webmanifest','favicon.svg','assets/img/icon-192.png','assets/img/icon-512.png','assets/img/hero.svg','assets/img/logo.svg'];
+var PRECACHE=['./','index.html','compare.html','cities.html','airports.html','blog.html','about.html','contact.html','disclosure.html','privacy.html','terms.html','accessibility.html','offline.html','assets/styles.css?v=1','assets/app.js?v=1','/assets/chat-widget.js?v=1','assets/links.js?v=1','manifest.webmanifest','favicon.svg','assets/img/icon-192.png','assets/img/icon-512.png','assets/img/hero.svg','assets/img/logo.svg'];
 self.addEventListener('install',function(e){e.waitUntil(caches.open(SHELL_CACHE).then(function(c){return c.addAll(PRECACHE)}).then(function(){return self.skipWaiting()}))});
 self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(keys){return Promise.all(keys.map(function(k){return (k!==SHELL_CACHE&&k!==IMAGE_CACHE)?caches.delete(k):null}))}).then(function(){return self.clients.claim()}))});
 self.addEventListener('message',function(e){if(e.data&&e.data.type==='SKIP_WAITING')self.skipWaiting()});
